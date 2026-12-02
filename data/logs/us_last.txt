@@ -1,31 +1,30 @@
-19:08:24 universe 2336
-19:08:35 yf 200 / 2336 hist 200
-19:08:46 yf 400 / 2336 hist 400
-19:08:58 yf 600 / 2336 hist 600
-19:09:09 yf 800 / 2336 hist 800
-19:09:21 yf 1000 / 2336 hist 1000
-19:09:33 yf 1200 / 2336 hist 1200
-19:09:44 yf 1400 / 2336 hist 1400
-19:09:56 yf 1600 / 2336 hist 1600
-19:10:07 yf 1800 / 2336 hist 1800
-19:10:19 yf 2000 / 2336 hist 2000
-19:10:31 yf 2200 / 2336 hist 2200
-19:10:39 yf 2336 / 2336 hist 2336
-19:10:40 yf 2 / 2 hist 2
-19:10:42 analyst NTSK ['acts', 'dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-19:10:43 analyst KOD ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CRVL"}}}
-19:11:17 analyst 60 / 61 종목 · 오류 0
-19:11:17 wrote data/us/analyst.json 30495 bytes
-19:11:17 wrote data/us/2026-11-30.json 241890 bytes
-19:11:17 wrote data/us/latest.json 241890 bytes
-19:11:17 wrote data/us/universe.json 550081 bytes
-19:11:18 wrote data/us/signals.json 895926 bytes
-19:11:18 wrote data/us/breadth.json 7801 bytes
-19:11:18 wrote data/us/sector_rs.json 1022448 bytes
-19:11:18 sector_rs 115 업종
-19:11:18 wrote data/us/cycles.json 89060 bytes
-19:11:18 cycles 125 업종
-19:11:56 wrote data/us/earnings.json 7253 bytes
-19:11:56 signals 2332
-19:11:56 wrote data/status_us.json 166 bytes
+01:59:51 universe 2337
+02:00:02 yf 200 / 2337 hist 200
+02:00:14 yf 400 / 2337 hist 400
+02:00:26 yf 600 / 2337 hist 600
+02:00:41 yf 800 / 2337 hist 800
+02:00:52 yf 1000 / 2337 hist 1000
+02:01:04 yf 1200 / 2337 hist 1200
+02:01:16 yf 1400 / 2337 hist 1400
+02:01:31 yf 1600 / 2337 hist 1600
+02:01:42 yf 1800 / 2337 hist 1800
+02:01:53 yf 2000 / 2337 hist 2000
+02:02:05 yf 2200 / 2337 hist 2200
+02:02:13 yf 2337 / 2337 hist 2337
+02:02:15 yf 2 / 2 hist 2
+02:02:17 analyst REPL ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+02:02:17 analyst SG ['acts', 'dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+02:02:48 analyst 51 / 51 종목 · 오류 0
+02:02:48 wrote data/us/analyst.json 31329 bytes
+02:02:48 wrote data/us/2026-12-02.json 207884 bytes
+02:02:48 wrote data/us/latest.json 207884 bytes
+02:02:48 wrote data/us/universe.json 549312 bytes
+02:02:48 wrote data/us/signals.json 889379 bytes
+02:02:48 wrote data/us/breadth.json 7989 bytes
+02:02:48 wrote data/us/sector_rs.json 1047371 bytes
+02:02:48 sector_rs 115 업종
+02:02:49 wrote data/us/cycles.json 89493 bytes
+02:02:49 cycles 125 업종
+02:03:28 wrote data/us/earnings.json 5960 bytes
+02:03:28 signals 2326
+02:03:28 wrote data/status_us.json 166 bytes
