@@ -1,31 +1,31 @@
-06:08:19 universe 2346
-06:08:30 yf 200 / 2346 hist 200
-06:08:44 yf 400 / 2346 hist 400
-06:08:56 yf 600 / 2346 hist 600
-06:09:09 yf 800 / 2346 hist 800
-06:09:22 yf 1000 / 2346 hist 1000
-06:09:36 yf 1200 / 2346 hist 1200
-06:09:49 yf 1400 / 2346 hist 1400
-06:10:01 yf 1600 / 2346 hist 1600
-06:10:14 yf 1800 / 2346 hist 1800
-06:10:28 yf 2000 / 2346 hist 2000
-06:10:41 yf 2200 / 2346 hist 2200
-06:10:51 yf 2346 / 2346 hist 2346
-06:10:53 yf 2 / 2 hist 2
-06:10:55 analyst ZS ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-06:10:55 analyst GMAB ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+19:46:51 universe 2339
+19:47:01 yf 200 / 2339 hist 200
+19:47:12 yf 400 / 2339 hist 400
+19:47:24 yf 600 / 2339 hist 600
+19:47:35 yf 800 / 2339 hist 800
+19:47:47 yf 1000 / 2339 hist 1000
+19:47:58 yf 1200 / 2339 hist 1200
+19:48:10 yf 1400 / 2339 hist 1400
+19:48:21 yf 1600 / 2339 hist 1600
+19:48:32 yf 1800 / 2339 hist 1800
+19:48:44 yf 2000 / 2339 hist 2000
+19:48:55 yf 2200 / 2339 hist 2200
+19:49:03 yf 2339 / 2339 hist 2339
+19:49:05 yf 2 / 2 hist 2
+19:49:07 analyst ZS ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+19:49:07 analyst GMAB ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: TOP"}}}
-06:11:39 analyst 72 / 73 종목 · 오류 0
-06:11:39 wrote data/us/analyst.json 44513 bytes
-06:11:39 wrote data/us/2026-12-03.json 299892 bytes
-06:11:39 wrote data/us/latest.json 299892 bytes
-06:11:39 wrote data/us/universe.json 551980 bytes
-06:11:39 wrote data/us/signals.json 899331 bytes
-06:11:39 wrote data/us/breadth.json 8180 bytes
-06:11:39 wrote data/us/sector_rs.json 1072310 bytes
-06:11:39 sector_rs 115 업종
-06:11:40 wrote data/us/cycles.json 89401 bytes
-06:11:40 cycles 125 업종
-06:12:11 wrote data/us/earnings.json 5082 bytes
-06:12:11 signals 2339
-06:12:11 wrote data/status_us.json 166 bytes
+19:49:48 analyst 72 / 73 종목 · 오류 0
+19:49:48 wrote data/us/analyst.json 44494 bytes
+19:49:48 wrote data/us/2026-12-03.json 299903 bytes
+19:49:48 wrote data/us/latest.json 299903 bytes
+19:49:48 wrote data/us/universe.json 550559 bytes
+19:49:48 wrote data/us/signals.json 897038 bytes
+19:49:48 wrote data/us/breadth.json 8180 bytes
+19:49:48 wrote data/us/sector_rs.json 1072103 bytes
+19:49:48 sector_rs 114 업종
+19:49:48 wrote data/us/cycles.json 89397 bytes
+19:49:48 cycles 125 업종
+19:50:27 wrote data/us/earnings.json 5082 bytes
+19:50:27 signals 2333
+19:50:27 wrote data/status_us.json 166 bytes
