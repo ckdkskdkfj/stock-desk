@@ -1,31 +1,31 @@
-19:46:51 universe 2339
-19:47:01 yf 200 / 2339 hist 200
-19:47:12 yf 400 / 2339 hist 400
-19:47:24 yf 600 / 2339 hist 600
-19:47:35 yf 800 / 2339 hist 800
-19:47:47 yf 1000 / 2339 hist 1000
-19:47:58 yf 1200 / 2339 hist 1200
-19:48:10 yf 1400 / 2339 hist 1400
-19:48:21 yf 1600 / 2339 hist 1600
-19:48:32 yf 1800 / 2339 hist 1800
-19:48:44 yf 2000 / 2339 hist 2000
-19:48:55 yf 2200 / 2339 hist 2200
-19:49:03 yf 2339 / 2339 hist 2339
-19:49:05 yf 2 / 2 hist 2
-19:49:07 analyst ZS ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-19:49:07 analyst GMAB ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: TOP"}}}
-19:49:48 analyst 72 / 73 종목 · 오류 0
-19:49:48 wrote data/us/analyst.json 44494 bytes
-19:49:48 wrote data/us/2026-12-03.json 299903 bytes
-19:49:48 wrote data/us/latest.json 299903 bytes
-19:49:48 wrote data/us/universe.json 550559 bytes
-19:49:48 wrote data/us/signals.json 897038 bytes
-19:49:48 wrote data/us/breadth.json 8180 bytes
-19:49:48 wrote data/us/sector_rs.json 1072103 bytes
-19:49:48 sector_rs 114 업종
-19:49:48 wrote data/us/cycles.json 89397 bytes
-19:49:48 cycles 125 업종
-19:50:27 wrote data/us/earnings.json 5082 bytes
-19:50:27 signals 2333
-19:50:27 wrote data/status_us.json 166 bytes
+12:01:28 universe 2338
+12:01:35 yf 200 / 2338 hist 200
+12:01:44 yf 400 / 2338 hist 400
+12:01:53 yf 600 / 2338 hist 600
+12:02:01 yf 800 / 2338 hist 800
+12:02:10 yf 1000 / 2338 hist 1000
+12:02:19 yf 1200 / 2338 hist 1200
+12:02:27 yf 1400 / 2338 hist 1400
+12:02:35 yf 1600 / 2338 hist 1600
+12:02:44 yf 1800 / 2338 hist 1800
+12:02:53 yf 2000 / 2338 hist 2000
+12:03:01 yf 2200 / 2338 hist 2200
+12:03:08 yf 2338 / 2338 hist 2338
+12:03:09 yf 2 / 2 hist 2
+12:03:11 analyst NTSK ['acts', 'dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+12:03:12 analyst KOD ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CRVL"}}}
+12:03:58 analyst 89 / 90 종목 · 오류 0
+12:03:58 wrote data/us/analyst.json 51810 bytes
+12:03:58 wrote data/us/2026-12-04.json 464751 bytes
+12:03:58 wrote data/us/latest.json 464751 bytes
+12:03:58 wrote data/us/universe.json 550532 bytes
+12:03:58 wrote data/us/signals.json 897504 bytes
+12:03:58 wrote data/us/breadth.json 8369 bytes
+12:03:58 wrote data/us/sector_rs.json 1096825 bytes
+12:03:58 sector_rs 114 업종
+12:03:58 wrote data/us/cycles.json 89041 bytes
+12:03:58 cycles 124 업종
+12:04:38 wrote data/us/earnings.json 5055 bytes
+12:04:38 signals 2335
+12:04:38 wrote data/status_us.json 168 bytes
