@@ -1,32 +1,30 @@
-16:14:54 universe 2314
-16:15:05 yf 200 / 2314 hist 200
-16:15:18 yf 400 / 2314 hist 400
-16:15:31 yf 600 / 2314 hist 600
-16:15:44 yf 800 / 2314 hist 800
-16:15:57 yf 1000 / 2314 hist 1000
-16:16:09 yf 1200 / 2314 hist 1200
-16:16:22 yf 1400 / 2314 hist 1400
-16:16:35 yf 1600 / 2314 hist 1600
-16:16:47 yf 1800 / 2314 hist 1800
-16:17:00 yf 2000 / 2314 hist 2000
-16:17:13 yf 2200 / 2314 hist 2200
-16:17:21 yf 2314 / 2314 hist 2314
-16:17:23 yf 2 / 2 hist 2
-16:17:25 analyst RYDE ['n30']
-16:17:25 analyst REPL ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: AGXI"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: GHC"}}}
-16:18:06 analyst 64 / 65 종목 · 오류 0
-16:18:06 wrote data/us/analyst.json 27001 bytes
-16:18:06 wrote data/us/2026-12-07.json 253470 bytes
-16:18:06 wrote data/us/latest.json 253470 bytes
-16:18:06 wrote data/us/universe.json 545403 bytes
-16:18:07 wrote data/us/signals.json 891177 bytes
-16:18:07 wrote data/us/breadth.json 8560 bytes
-16:18:07 wrote data/us/sector_rs.json 1121744 bytes
-16:18:07 sector_rs 115 업종
-16:18:07 wrote data/us/cycles.json 90413 bytes
-16:18:07 cycles 125 업종
-16:18:37 wrote data/us/earnings.json 5103 bytes
-16:18:37 signals 2311
-16:18:37 wrote data/status_us.json 166 bytes
+15:04:02 universe 2309
+15:04:12 yf 200 / 2309 hist 200
+15:04:24 yf 400 / 2309 hist 400
+15:04:36 yf 600 / 2309 hist 600
+15:04:46 yf 800 / 2309 hist 800
+15:04:57 yf 1000 / 2309 hist 1000
+15:05:09 yf 1200 / 2309 hist 1200
+15:05:23 yf 1400 / 2309 hist 1400
+15:05:38 yf 1600 / 2309 hist 1600
+15:05:52 yf 1800 / 2309 hist 1800
+15:06:07 yf 2000 / 2309 hist 2000
+15:06:21 yf 2200 / 2309 hist 2200
+15:06:30 yf 2309 / 2309 hist 2309
+15:06:32 yf 2 / 2 hist 2
+15:06:34 analyst TENB ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+15:06:35 analyst ATEN ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+15:07:04 analyst 43 / 43 종목 · 오류 0
+15:07:04 wrote data/us/analyst.json 16895 bytes
+15:07:04 wrote data/us/2026-12-08.json 166347 bytes
+15:07:04 wrote data/us/latest.json 166347 bytes
+15:07:04 wrote data/us/universe.json 543608 bytes
+15:07:05 wrote data/us/signals.json 886481 bytes
+15:07:05 wrote data/us/breadth.json 8751 bytes
+15:07:05 wrote data/us/sector_rs.json 1146691 bytes
+15:07:05 sector_rs 115 업종
+15:07:05 wrote data/us/cycles.json 89298 bytes
+15:07:05 cycles 125 업종
+15:07:42 wrote data/us/earnings.json 4274 bytes
+15:07:42 signals 2306
+15:07:42 wrote data/status_us.json 166 bytes
