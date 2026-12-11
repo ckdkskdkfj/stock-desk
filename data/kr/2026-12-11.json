@@ -1,0 +1,29 @@
+{
+ "market": "KR",
+ "date": "2026-12-11",
+ "src": "naver",
+ "generatedAt": "2026-12-11T09:05:53+09:00",
+ "regime": {
+  "index": 5130.07,
+  "ma200": 6513.53,
+  "ma200Falling": true,
+  "ret60": -23.25,
+  "name": "코스피"
+ },
+ "universe": {
+  "n": 286,
+  "minMcap": 1000000000000.0,
+  "rsN": 284
+ },
+ "highs": {
+  "raw": 0,
+  "pass": 0,
+  "basDt": "2026-12-11",
+  "src": "naver"
+ },
+ "candidates": [],
+ "poolCodes": [],
+ "flags": [
+  "국내 시세: 네이버 시세 · 기준일 2026-12-11 당일 종가 · 풀 0 → 60일 신고가 0 · RS 기준 집단 284종목"
+ ]
+}
