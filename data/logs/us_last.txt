@@ -1,31 +1,31 @@
-20:06:21 universe 2302
-20:06:32 yf 200 / 2302 hist 200
-20:06:44 yf 400 / 2302 hist 400
-20:06:56 yf 600 / 2302 hist 600
-20:07:08 yf 800 / 2302 hist 800
-20:07:20 yf 1000 / 2302 hist 1000
-20:07:32 yf 1200 / 2302 hist 1200
-20:07:44 yf 1400 / 2302 hist 1400
-20:07:55 yf 1600 / 2302 hist 1600
-20:08:07 yf 1800 / 2302 hist 1800
-20:08:19 yf 2000 / 2302 hist 2000
-20:08:31 yf 2200 / 2302 hist 2200
-20:08:38 yf 2302 / 2302 hist 2302
-20:08:39 yf 2 / 2 hist 2
-20:08:41 analyst UPBD ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-20:08:42 analyst PRCH ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FRHC"}}}
-20:08:48 analyst 12 / 13 종목 · 오류 0
-20:08:48 wrote data/us/analyst.json 4288 bytes
-20:08:48 wrote data/us/2026-12-10.json 49252 bytes
-20:08:48 wrote data/us/latest.json 49252 bytes
-20:08:49 wrote data/us/universe.json 543036 bytes
-20:08:49 wrote data/us/signals.json 900083 bytes
-20:08:49 wrote data/us/breadth.json 9131 bytes
-20:08:49 wrote data/us/sector_rs.json 1196597 bytes
-20:08:49 sector_rs 115 업종
-20:08:49 wrote data/us/cycles.json 87278 bytes
-20:08:49 cycles 125 업종
-20:09:25 wrote data/us/earnings.json 3043 bytes
-20:09:25 signals 2299
-20:09:25 wrote data/status_us.json 166 bytes
+20:26:21 universe 2303
+20:26:29 yf 200 / 2303 hist 200
+20:26:38 yf 400 / 2303 hist 400
+20:26:48 yf 600 / 2303 hist 600
+20:26:57 yf 800 / 2303 hist 800
+20:27:06 yf 1000 / 2303 hist 1000
+20:27:15 yf 1200 / 2303 hist 1200
+20:27:23 yf 1400 / 2303 hist 1400
+20:27:33 yf 1600 / 2303 hist 1600
+20:27:41 yf 1800 / 2303 hist 1800
+20:27:50 yf 2000 / 2303 hist 2000
+20:28:00 yf 2200 / 2303 hist 2200
+20:28:06 yf 2303 / 2303 hist 2303
+20:28:08 yf 2 / 2 hist 2
+20:28:09 analyst UPBD ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+20:28:10 analyst ULCC ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MGRT"}}}
+20:28:18 analyst 16 / 17 종목 · 오류 0
+20:28:18 wrote data/us/analyst.json 5470 bytes
+20:28:18 wrote data/us/2026-12-11.json 64242 bytes
+20:28:18 wrote data/us/latest.json 64242 bytes
+20:28:18 wrote data/us/universe.json 542272 bytes
+20:28:18 wrote data/us/signals.json 889651 bytes
+20:28:18 wrote data/us/breadth.json 9321 bytes
+20:28:18 wrote data/us/sector_rs.json 1221550 bytes
+20:28:18 sector_rs 115 업종
+20:28:18 wrote data/us/cycles.json 88418 bytes
+20:28:18 cycles 126 업종
+20:30:37 wrote data/us/earnings.json 2977 bytes
+20:30:37 signals 2299
+20:30:37 wrote data/status_us.json 166 bytes
