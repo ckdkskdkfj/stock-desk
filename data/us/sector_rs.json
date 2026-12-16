@@ -79092,6 +79092,1621 @@
     }
    ],
    "date": "2026-12-11"
+  },
+  {
+   "sectors": [
+    {
+     "sector": "Advertising",
+     "n": 4,
+     "r60": 32.3,
+     "r20": 2.0,
+     "rsr": 92.5,
+     "a20": 25,
+     "nh60": 1,
+     "top": [
+      "CRTO",
+      "STGW",
+      "IBTA"
+     ]
+    },
+    {
+     "sector": "Other Pharmaceuticals",
+     "n": 4,
+     "r60": 20.6,
+     "r20": -0.4,
+     "rsr": 89.0,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "HLF",
+      "MCK",
+      "CAH"
+     ]
+    },
+    {
+     "sector": "Garments and Clothing",
+     "n": 5,
+     "r60": 14.9,
+     "r20": -2.5,
+     "rsr": 86.4,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "VFC",
+      "PVH",
+      "RL"
+     ]
+    },
+    {
+     "sector": "Specialty Chemicals",
+     "n": 4,
+     "r60": 28.6,
+     "r20": 1.6,
+     "rsr": 85.5,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "CLX",
+      "CSL",
+      "HWKN"
+     ]
+    },
+    {
+     "sector": "Package Goods/Cosmetics",
+     "n": 10,
+     "r60": 16.2,
+     "r20": -2.7,
+     "rsr": 80.0,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "COTY",
+      "IPAR",
+      "PG"
+     ]
+    },
+    {
+     "sector": "Food Distributors",
+     "n": 6,
+     "r60": 20.5,
+     "r20": 5.6,
+     "rsr": 79.2,
+     "a20": 83,
+     "nh60": 0,
+     "top": [
+      "DPZ",
+      "PFGC",
+      "USFD"
+     ]
+    },
+    {
+     "sector": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
+     "n": 6,
+     "r60": 21.8,
+     "r20": 7.5,
+     "rsr": 77.8,
+     "a20": 67,
+     "nh60": 0,
+     "top": [
+      "AXGN",
+      "LIVN",
+      "CBLL"
+     ]
+    },
+    {
+     "sector": "Cable & Other Pay Television Services",
+     "n": 10,
+     "r60": 15.5,
+     "r20": 3.8,
+     "rsr": 77.6,
+     "a20": 80,
+     "nh60": 0,
+     "top": [
+      "CHTR",
+      "LBTYK",
+      "LILA"
+     ]
+    },
+    {
+     "sector": "Ophthalmic Goods",
+     "n": 6,
+     "r60": 12.8,
+     "r20": -4.6,
+     "rsr": 77.2,
+     "a20": 17,
+     "nh60": 0,
+     "top": [
+      "BLCO",
+      "STAA",
+      "EYE"
+     ]
+    },
+    {
+     "sector": "Restaurants",
+     "n": 21,
+     "r60": 12.7,
+     "r20": 1.8,
+     "rsr": 76.1,
+     "a20": 52,
+     "nh60": 0,
+     "top": [
+      "SG",
+      "WING",
+      "WEN"
+     ]
+    },
+    {
+     "sector": "Water Supply",
+     "n": 6,
+     "r60": 8.7,
+     "r20": 4.8,
+     "rsr": 73.3,
+     "a20": 83,
+     "nh60": 1,
+     "top": [
+      "AWK",
+      "WTRG",
+      "AWR"
+     ]
+    },
+    {
+     "sector": "Hospital/Nursing Management",
+     "n": 13,
+     "r60": 12.1,
+     "r20": -2.3,
+     "rsr": 72.5,
+     "a20": 54,
+     "nh60": 2,
+     "top": [
+      "SGRY",
+      "ARDT",
+      "HCSG"
+     ]
+    },
+    {
+     "sector": "Diversified Commercial Services",
+     "n": 21,
+     "r60": 6.9,
+     "r20": -2.8,
+     "rsr": 72.0,
+     "a20": 38,
+     "nh60": 0,
+     "top": [
+      "UPBD",
+      "ADT",
+      "PRG"
+     ]
+    },
+    {
+     "sector": "Beverages (Production/Distribution)",
+     "n": 17,
+     "r60": 7.0,
+     "r20": -6.7,
+     "rsr": 71.1,
+     "a20": 12,
+     "nh60": 0,
+     "top": [
+      "SAM",
+      "CELH",
+      "DEO"
+     ]
+    },
+    {
+     "sector": "Department/Specialty Retail Stores",
+     "n": 12,
+     "r60": 13.7,
+     "r20": -4.3,
+     "rsr": 70.6,
+     "a20": 33,
+     "nh60": 1,
+     "top": [
+      "KSS",
+      "DLTR",
+      "OLLI"
+     ]
+    },
+    {
+     "sector": "Power Generation",
+     "n": 13,
+     "r60": 6.4,
+     "r20": -4.9,
+     "rsr": 70.2,
+     "a20": 8,
+     "nh60": 0,
+     "top": [
+      "WEC",
+      "ED",
+      "PCG"
+     ]
+    },
+    {
+     "sector": "Hotels/Resorts",
+     "n": 23,
+     "r60": 9.5,
+     "r20": -1.8,
+     "rsr": 69.9,
+     "a20": 26,
+     "nh60": 0,
+     "top": [
+      "OSW",
+      "TNL",
+      "H"
+     ]
+    },
+    {
+     "sector": "Plastic Products",
+     "n": 5,
+     "r60": 10.0,
+     "r20": -2.8,
+     "rsr": 69.6,
+     "a20": 20,
+     "nh60": 0,
+     "top": [
+      "SWIM",
+      "ATR",
+      "AWI"
+     ]
+    },
+    {
+     "sector": "Catalog/Specialty Distribution",
+     "n": 9,
+     "r60": 3.1,
+     "r20": -1.1,
+     "rsr": 69.3,
+     "a20": 44,
+     "nh60": 1,
+     "top": [
+      "CHWY",
+      "GCT",
+      "CPNG"
+     ]
+    },
+    {
+     "sector": "Specialty Foods",
+     "n": 4,
+     "r60": 8.4,
+     "r20": 3.4,
+     "rsr": 69.0,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "JJSF",
+      "MICC",
+      "HSY"
+     ]
+    },
+    {
+     "sector": "Forest Products",
+     "n": 5,
+     "r60": 13.8,
+     "r20": -3.3,
+     "rsr": 69.0,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "TREX",
+      "FBIN",
+      "LPX"
+     ]
+    },
+    {
+     "sector": "Biotechnology: Commercial Physical & Biological Resarch",
+     "n": 6,
+     "r60": 6.5,
+     "r20": 2.1,
+     "rsr": 68.5,
+     "a20": 33,
+     "nh60": 0,
+     "top": [
+      "ICLR",
+      "CRL",
+      "ABSI"
+     ]
+    },
+    {
+     "sector": "Recreational Games/Products/Toys",
+     "n": 6,
+     "r60": 7.4,
+     "r20": -2.3,
+     "rsr": 68.5,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "HAS",
+      "CALY",
+      "MAT"
+     ]
+    },
+    {
+     "sector": "Industrial Specialties",
+     "n": 18,
+     "r60": 4.3,
+     "r20": -3.8,
+     "rsr": 68.2,
+     "a20": 33,
+     "nh60": 0,
+     "top": [
+      "ENOV",
+      "POOL",
+      "CDRE"
+     ]
+    },
+    {
+     "sector": "Broadcasting",
+     "n": 9,
+     "r60": 8.0,
+     "r20": 1.5,
+     "rsr": 68.0,
+     "a20": 67,
+     "nh60": 0,
+     "top": [
+      "NXST",
+      "SBGI",
+      "SPOT"
+     ]
+    },
+    {
+     "sector": "Environmental Services",
+     "n": 6,
+     "r60": 10.7,
+     "r20": -3.6,
+     "rsr": 67.0,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "WM",
+      "RSG",
+      "WCN"
+     ]
+    },
+    {
+     "sector": "Clothing/Shoe/Accessory Stores",
+     "n": 9,
+     "r60": 3.0,
+     "r20": -9.5,
+     "rsr": 66.3,
+     "a20": 22,
+     "nh60": 0,
+     "top": [
+      "ANF",
+      "AEO",
+      "BOOT"
+     ]
+    },
+    {
+     "sector": "Apparel",
+     "n": 14,
+     "r60": 5.8,
+     "r20": -8.5,
+     "rsr": 65.3,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "FIGS",
+      "REF",
+      "COLM"
+     ]
+    },
+    {
+     "sector": "Professional Services",
+     "n": 13,
+     "r60": 11.1,
+     "r20": -0.7,
+     "rsr": 65.0,
+     "a20": 46,
+     "nh60": 0,
+     "top": [
+      "FCN",
+      "BAH",
+      "EXPO"
+     ]
+    },
+    {
+     "sector": "Containers/Packaging",
+     "n": 12,
+     "r60": 5.8,
+     "r20": -4.5,
+     "rsr": 64.1,
+     "a20": 8,
+     "nh60": 0,
+     "top": [
+      "GPK",
+      "CCK",
+      "REYN"
+     ]
+    },
+    {
+     "sector": "Computer Communications Equipment",
+     "n": 6,
+     "r60": 8.7,
+     "r20": 24.4,
+     "rsr": 63.3,
+     "a20": 100,
+     "nh60": 0,
+     "top": [
+      "ATEN",
+      "EXTR",
+      "CSCO"
+     ]
+    },
+    {
+     "sector": "Business Services",
+     "n": 45,
+     "r60": 2.8,
+     "r20": -4.1,
+     "rsr": 62.9,
+     "a20": 27,
+     "nh60": 0,
+     "top": [
+      "RSKD",
+      "AHG",
+      "RDWR"
+     ]
+    },
+    {
+     "sector": "Retail-Auto Dealers and Gas Stations",
+     "n": 14,
+     "r60": 1.5,
+     "r20": 0.1,
+     "rsr": 62.6,
+     "a20": 50,
+     "nh60": 1,
+     "top": [
+      "CASY",
+      "CVNA",
+      "ABG"
+     ]
+    },
+    {
+     "sector": "Consumer Electronics/Appliances",
+     "n": 10,
+     "r60": 7.7,
+     "r20": -1.4,
+     "rsr": 62.2,
+     "a20": 30,
+     "nh60": 0,
+     "top": [
+      "SN",
+      "PLBL",
+      "SONO"
+     ]
+    },
+    {
+     "sector": "Other Specialty Stores",
+     "n": 14,
+     "r60": 9.2,
+     "r20": -7.2,
+     "rsr": 61.6,
+     "a20": 29,
+     "nh60": 0,
+     "top": [
+      "BOBS",
+      "REAL",
+      "ARHS"
+     ]
+    },
+    {
+     "sector": "Misc Health and Biotechnology Services",
+     "n": 4,
+     "r60": 12.9,
+     "r20": -2.2,
+     "rsr": 61.2,
+     "a20": 25,
+     "nh60": 0,
+     "top": [
+      "PGNY",
+      "AGL",
+      "DVA"
+     ]
+    },
+    {
+     "sector": "Meat/Poultry/Fish",
+     "n": 5,
+     "r60": -3.0,
+     "r20": 3.0,
+     "rsr": 61.0,
+     "a20": 40,
+     "nh60": 0,
+     "top": [
+      "TSN",
+      "JBS",
+      "PPC"
+     ]
+    },
+    {
+     "sector": "Transportation Services",
+     "n": 11,
+     "r60": 1.8,
+     "r20": -5.1,
+     "rsr": 60.9,
+     "a20": 36,
+     "nh60": 0,
+     "top": [
+      "RXO",
+      "LIND",
+      "GXO"
+     ]
+    },
+    {
+     "sector": "Railroads",
+     "n": 7,
+     "r60": 1.3,
+     "r20": -6.0,
+     "rsr": 60.7,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "CP",
+      "UNP",
+      "CSX"
+     ]
+    },
+    {
+     "sector": "RETAIL: Building Materials",
+     "n": 9,
+     "r60": 5.8,
+     "r20": -4.2,
+     "rsr": 60.6,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "LOW",
+      "HD",
+      "TSCO"
+     ]
+    },
+    {
+     "sector": "Medical/Nursing Services",
+     "n": 13,
+     "r60": 2.2,
+     "r20": -3.1,
+     "rsr": 60.1,
+     "a20": 31,
+     "nh60": 0,
+     "top": [
+      "PRVA",
+      "OPCH",
+      "BTSG"
+     ]
+    },
+    {
+     "sector": "Consumer Specialties",
+     "n": 4,
+     "r60": 4.6,
+     "r20": -7.9,
+     "rsr": 59.8,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "VSTS",
+      "SIG",
+      "CENTA"
+     ]
+    },
+    {
+     "sector": "Services-Misc. Amusement & Recreation",
+     "n": 20,
+     "r60": 4.2,
+     "r20": 2.7,
+     "rsr": 59.4,
+     "a20": 50,
+     "nh60": 1,
+     "top": [
+      "DIS",
+      "WMG",
+      "MANU"
+     ]
+    },
+    {
+     "sector": "Biotechnology: Biological Products (No Diagnostic Substances)",
+     "n": 39,
+     "r60": 4.6,
+     "r20": 0.7,
+     "rsr": 59.3,
+     "a20": 46,
+     "nh60": 1,
+     "top": [
+      "KOD",
+      "REPL",
+      "VCEL"
+     ]
+    },
+    {
+     "sector": "Air Freight/Delivery Services",
+     "n": 12,
+     "r60": 0.1,
+     "r20": -2.8,
+     "rsr": 59.3,
+     "a20": 42,
+     "nh60": 0,
+     "top": [
+      "ULCC",
+      "CPA",
+      "ALGT"
+     ]
+    },
+    {
+     "sector": "Building Materials",
+     "n": 6,
+     "r60": -1.1,
+     "r20": -3.5,
+     "rsr": 59.2,
+     "a20": 33,
+     "nh60": 0,
+     "top": [
+      "AMRZ",
+      "CRH",
+      "LOMA"
+     ]
+    },
+    {
+     "sector": "Biotechnology: Pharmaceutical Preparations",
+     "n": 130,
+     "r60": 3.1,
+     "r20": 1.8,
+     "rsr": 58.9,
+     "a20": 52,
+     "nh60": 4,
+     "top": [
+      "VRDN",
+      "XERS",
+      "GMAB"
+     ]
+    },
+    {
+     "sector": "Specialty Insurers",
+     "n": 20,
+     "r60": 5.5,
+     "r20": -2.0,
+     "rsr": 58.7,
+     "a20": 20,
+     "nh60": 0,
+     "top": [
+      "CRVL",
+      "MRSH",
+      "AJG"
+     ]
+    },
+    {
+     "sector": "Medical/Dental Instruments",
+     "n": 40,
+     "r60": 2.6,
+     "r20": -0.1,
+     "rsr": 58.6,
+     "a20": 55,
+     "nh60": 1,
+     "top": [
+      "GKOS",
+      "PRCT",
+      "TFX"
+     ]
+    },
+    {
+     "sector": "Property-Casualty Insurers",
+     "n": 44,
+     "r60": 0.6,
+     "r20": -7.0,
+     "rsr": 58.4,
+     "a20": 5,
+     "nh60": 0,
+     "top": [
+      "DGICB",
+      "PLMR",
+      "SIGI"
+     ]
+    },
+    {
+     "sector": "Real Estate Investment Trusts",
+     "n": 97,
+     "r60": -0.2,
+     "r20": -1.6,
+     "rsr": 58.2,
+     "a20": 45,
+     "nh60": 0,
+     "top": [
+      "APLE",
+      "DRH",
+      "AHR"
+     ]
+    },
+    {
+     "sector": "Oil/Gas Transmission",
+     "n": 9,
+     "r60": 1.6,
+     "r20": -5.7,
+     "rsr": 58.1,
+     "a20": 22,
+     "nh60": 0,
+     "top": [
+      "LNG",
+      "OGS",
+      "ATO"
+     ]
+    },
+    {
+     "sector": "Computer Software: Prepackaged Software",
+     "n": 113,
+     "r60": 0.6,
+     "r20": -7.5,
+     "rsr": 57.9,
+     "a20": 30,
+     "nh60": 0,
+     "top": [
+      "NTSK",
+      "BRZE",
+      "GDYN"
+     ]
+    },
+    {
+     "sector": "Electric Utilities: Central",
+     "n": 39,
+     "r60": 1.1,
+     "r20": -3.6,
+     "rsr": 57.2,
+     "a20": 36,
+     "nh60": 0,
+     "top": [
+      "TLN",
+      "TAC",
+      "BEPC"
+     ]
+    },
+    {
+     "sector": "EDP Services",
+     "n": 48,
+     "r60": 4.8,
+     "r20": -4.0,
+     "rsr": 56.6,
+     "a20": 44,
+     "nh60": 1,
+     "top": [
+      "LFTO",
+      "EPAM",
+      "PSN"
+     ]
+    },
+    {
+     "sector": "Office Equipment/Supplies/Services",
+     "n": 7,
+     "r60": 8.6,
+     "r20": -8.5,
+     "rsr": 56.4,
+     "a20": 29,
+     "nh60": 0,
+     "top": [
+      "VYX",
+      "GWW",
+      "NATL"
+     ]
+    },
+    {
+     "sector": "Shoe Manufacturing",
+     "n": 7,
+     "r60": -2.8,
+     "r20": -12.4,
+     "rsr": 55.9,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "CROX",
+      "WWW",
+      "ONON"
+     ]
+    },
+    {
+     "sector": "Packaged Foods",
+     "n": 21,
+     "r60": -0.1,
+     "r20": -5.4,
+     "rsr": 55.2,
+     "a20": 33,
+     "nh60": 0,
+     "top": [
+      "BRBR",
+      "SMPL",
+      "MZTI"
+     ]
+    },
+    {
+     "sector": "Food Chains",
+     "n": 8,
+     "r60": 0.3,
+     "r20": -7.9,
+     "rsr": 54.8,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "TBBB",
+      "KR",
+      "WMK"
+     ]
+    },
+    {
+     "sector": "Fluid Controls",
+     "n": 6,
+     "r60": 0.3,
+     "r20": -3.1,
+     "rsr": 54.0,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "ITT",
+      "FLS",
+      "IEX"
+     ]
+    },
+    {
+     "sector": "Military/Government/Technical",
+     "n": 28,
+     "r60": 0.8,
+     "r20": -0.5,
+     "rsr": 53.3,
+     "a20": 71,
+     "nh60": 0,
+     "top": [
+      "ACM",
+      "STN",
+      "LOAR"
+     ]
+    },
+    {
+     "sector": "Integrated Freight & Logistics",
+     "n": 4,
+     "r60": 4.4,
+     "r20": 6.4,
+     "rsr": 52.0,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "BCO",
+      "EXPD",
+      "CHRW"
+     ]
+    },
+    {
+     "sector": "Computer peripheral equipment",
+     "n": 4,
+     "r60": -0.9,
+     "r20": 32.3,
+     "rsr": 51.8,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "PANW",
+      "FTNT",
+      "LOGI"
+     ]
+    },
+    {
+     "sector": "Real Estate",
+     "n": 19,
+     "r60": -1.8,
+     "r20": -2.3,
+     "rsr": 51.3,
+     "a20": 16,
+     "nh60": 0,
+     "top": [
+      "FSV",
+      "VAC",
+      "CSGP"
+     ]
+    },
+    {
+     "sector": "Biotechnology: Laboratory Analytical Instruments",
+     "n": 9,
+     "r60": -7.0,
+     "r20": -4.4,
+     "rsr": 50.7,
+     "a20": 11,
+     "nh60": 0,
+     "top": [
+      "MTD",
+      "A",
+      "WAT"
+     ]
+    },
+    {
+     "sector": "Homebuilding",
+     "n": 18,
+     "r60": -4.6,
+     "r20": -7.3,
+     "rsr": 50.6,
+     "a20": 11,
+     "nh60": 0,
+     "top": [
+      "CVCO",
+      "SKY",
+      "IBP"
+     ]
+    },
+    {
+     "sector": "Auto Parts:O.E.M.",
+     "n": 19,
+     "r60": -7.7,
+     "r20": -1.6,
+     "rsr": 50.5,
+     "a20": 21,
+     "nh60": 0,
+     "top": [
+      "MOD",
+      "ATMU",
+      "PATK"
+     ]
+    },
+    {
+     "sector": "Medical Specialities",
+     "n": 29,
+     "r60": -7.5,
+     "r20": -5.0,
+     "rsr": 50.4,
+     "a20": 24,
+     "nh60": 0,
+     "top": [
+      "CDNA",
+      "TRUP",
+      "LMRI"
+     ]
+    },
+    {
+     "sector": "Home Furnishings",
+     "n": 8,
+     "r60": -3.8,
+     "r20": -3.9,
+     "rsr": 48.9,
+     "a20": 12,
+     "nh60": 0,
+     "top": [
+      "CODI",
+      "MHK",
+      "SGI"
+     ]
+    },
+    {
+     "sector": "Aerospace",
+     "n": 17,
+     "r60": -0.9,
+     "r20": -3.5,
+     "rsr": 48.2,
+     "a20": 35,
+     "nh60": 0,
+     "top": [
+      "SARO",
+      "HEI",
+      "HON"
+     ]
+    },
+    {
+     "sector": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
+     "n": 6,
+     "r60": 1.4,
+     "r20": 0.2,
+     "rsr": 48.2,
+     "a20": 17,
+     "nh60": 0,
+     "top": [
+      "IDXX",
+      "ORKA",
+      "LNTH"
+     ]
+    },
+    {
+     "sector": "Computer Software: Programming Data Processing",
+     "n": 28,
+     "r60": -2.2,
+     "r20": -5.0,
+     "rsr": 46.9,
+     "a20": 36,
+     "nh60": 0,
+     "top": [
+      "APP",
+      "PUBM",
+      "EVER"
+     ]
+    },
+    {
+     "sector": "Industrial Machinery/Components",
+     "n": 101,
+     "r60": -6.6,
+     "r20": -4.8,
+     "rsr": 46.9,
+     "a20": 30,
+     "nh60": 0,
+     "top": [
+      "CRCT",
+      "VNT",
+      "AZTA"
+     ]
+    },
+    {
+     "sector": "Other Consumer Services",
+     "n": 17,
+     "r60": -7.6,
+     "r20": -4.7,
+     "rsr": 46.2,
+     "a20": 41,
+     "nh60": 1,
+     "top": [
+      "CRAI",
+      "DFIN",
+      "UTI"
+     ]
+    },
+    {
+     "sector": "Trusts Except Educational Religious and Charitable",
+     "n": 6,
+     "r60": -5.4,
+     "r20": -2.6,
+     "rsr": 46.0,
+     "a20": 17,
+     "nh60": 0,
+     "top": [
+      "RQI",
+      "MIN",
+      "PDO"
+     ]
+    },
+    {
+     "sector": "Medicinal Chemicals and Botanical Products",
+     "n": 7,
+     "r60": -7.0,
+     "r20": -5.9,
+     "rsr": 45.9,
+     "a20": 14,
+     "nh60": 0,
+     "top": [
+      "MO",
+      "BTI",
+      "PM"
+     ]
+    },
+    {
+     "sector": "Auto Manufacturing",
+     "n": 13,
+     "r60": -8.3,
+     "r20": -3.0,
+     "rsr": 44.5,
+     "a20": 46,
+     "nh60": 0,
+     "top": [
+      "TM",
+      "HMC",
+      "FSS"
+     ]
+    },
+    {
+     "sector": "Investment Managers",
+     "n": 37,
+     "r60": -8.8,
+     "r20": -10.2,
+     "rsr": 44.3,
+     "a20": 3,
+     "nh60": 0,
+     "top": [
+      "MORN",
+      "AMG",
+      "VCTR"
+     ]
+    },
+    {
+     "sector": "Radio And Television Broadcasting And Communications Equipment",
+     "n": 6,
+     "r60": -8.0,
+     "r20": -1.3,
+     "rsr": 44.2,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "UI",
+      "MSI",
+      "HLIT"
+     ]
+    },
+    {
+     "sector": "Finance/Investors Services",
+     "n": 6,
+     "r60": -6.8,
+     "r20": -5.5,
+     "rsr": 43.5,
+     "a20": 17,
+     "nh60": 0,
+     "top": [
+      "MAIN",
+      "HASI",
+      "CET"
+     ]
+    },
+    {
+     "sector": "Natural Gas Distribution",
+     "n": 16,
+     "r60": -4.5,
+     "r20": -1.9,
+     "rsr": 43.1,
+     "a20": 25,
+     "nh60": 0,
+     "top": [
+      "KNTK",
+      "TRP",
+      "TRGP"
+     ]
+    },
+    {
+     "sector": "Major Chemicals",
+     "n": 33,
+     "r60": -10.5,
+     "r20": -8.0,
+     "rsr": 42.8,
+     "a20": 18,
+     "nh60": 0,
+     "top": [
+      "VVV",
+      "WDFC",
+      "SOLS"
+     ]
+    },
+    {
+     "sector": "Publishing",
+     "n": 4,
+     "r60": -1.2,
+     "r20": -4.7,
+     "rsr": 42.8,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "TRI",
+      "MH",
+      "WBTN"
+     ]
+    },
+    {
+     "sector": "Metal Fabrications",
+     "n": 25,
+     "r60": -9.4,
+     "r20": -3.7,
+     "rsr": 41.8,
+     "a20": 44,
+     "nh60": 1,
+     "top": [
+      "CXT",
+      "CR",
+      "FELE"
+     ]
+    },
+    {
+     "sector": "Investment Bankers/Brokers/Service",
+     "n": 43,
+     "r60": -8.6,
+     "r20": -5.9,
+     "rsr": 41.2,
+     "a20": 14,
+     "nh60": 0,
+     "top": [
+      "CBOE",
+      "TW",
+      "NDAQ"
+     ]
+    },
+    {
+     "sector": "Telecommunications Equipment",
+     "n": 36,
+     "r60": -10.3,
+     "r20": -2.4,
+     "rsr": 40.6,
+     "a20": 50,
+     "nh60": 0,
+     "top": [
+      "ATEX",
+      "IDT",
+      "TU"
+     ]
+    },
+    {
+     "sector": "Steel/Iron Ore",
+     "n": 9,
+     "r60": -12.2,
+     "r20": -7.3,
+     "rsr": 39.7,
+     "a20": 22,
+     "nh60": 0,
+     "top": [
+      "ATI",
+      "NUE",
+      "WS"
+     ]
+    },
+    {
+     "sector": "Computer Manufacturing",
+     "n": 6,
+     "r60": -1.0,
+     "r20": -6.3,
+     "rsr": 39.5,
+     "a20": 17,
+     "nh60": 0,
+     "top": [
+      "IBM",
+      "OMCL",
+      "AAPL"
+     ]
+    },
+    {
+     "sector": "Marine Transportation",
+     "n": 31,
+     "r60": -16.7,
+     "r20": -6.8,
+     "rsr": 38.6,
+     "a20": 19,
+     "nh60": 0,
+     "top": [
+      "CCL",
+      "RCL",
+      "NCLH"
+     ]
+    },
+    {
+     "sector": "Retail: Computer Software & Peripheral Equipment",
+     "n": 4,
+     "r60": -5.5,
+     "r20": -8.3,
+     "rsr": 38.2,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "PLUS",
+      "INGM",
+      "SNX"
+     ]
+    },
+    {
+     "sector": "Trucking Freight/Courier Services",
+     "n": 10,
+     "r60": -8.6,
+     "r20": -7.6,
+     "rsr": 37.6,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "UPS",
+      "ODFL",
+      "ARCB"
+     ]
+    },
+    {
+     "sector": "Agricultural Chemicals",
+     "n": 5,
+     "r60": -15.2,
+     "r20": -8.9,
+     "rsr": 36.4,
+     "a20": 40,
+     "nh60": 0,
+     "top": [
+      "SMG",
+      "MOS",
+      "CF"
+     ]
+    },
+    {
+     "sector": "Oil & Gas Production",
+     "n": 54,
+     "r60": -14.7,
+     "r20": -12.4,
+     "rsr": 34.7,
+     "a20": 7,
+     "nh60": 0,
+     "top": [
+      "BIP",
+      "RRC",
+      "CTRI"
+     ]
+    },
+    {
+     "sector": "Finance Companies",
+     "n": 8,
+     "r60": -14.3,
+     "r20": -8.8,
+     "rsr": 34.0,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "ECPG",
+      "JCAP",
+      "QQQX"
+     ]
+    },
+    {
+     "sector": "Commercial Banks",
+     "n": 23,
+     "r60": -14.6,
+     "r20": -10.6,
+     "rsr": 33.6,
+     "a20": 13,
+     "nh60": 0,
+     "top": [
+      "IBN",
+      "HDB",
+      "ESQ"
+     ]
+    },
+    {
+     "sector": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
+     "n": 11,
+     "r60": -22.3,
+     "r20": -10.9,
+     "rsr": 33.3,
+     "a20": 18,
+     "nh60": 0,
+     "top": [
+      "VMC",
+      "MLM",
+      "KNF"
+     ]
+    },
+    {
+     "sector": "Finance: Consumer Services",
+     "n": 52,
+     "r60": -18.0,
+     "r20": -8.9,
+     "rsr": 33.1,
+     "a20": 23,
+     "nh60": 1,
+     "top": [
+      "GPGI",
+      "RHLD",
+      "RKT"
+     ]
+    },
+    {
+     "sector": "Coal Mining",
+     "n": 5,
+     "r60": -17.2,
+     "r20": -12.5,
+     "rsr": 32.4,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "NRP",
+      "HCC",
+      "CNR"
+     ]
+    },
+    {
+     "sector": "Accident &Health Insurance",
+     "n": 4,
+     "r60": -9.2,
+     "r20": -12.1,
+     "rsr": 32.0,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "AFL",
+      "CNO",
+      "PFG"
+     ]
+    },
+    {
+     "sector": "Electronic Components",
+     "n": 15,
+     "r60": -20.6,
+     "r20": -6.3,
+     "rsr": 31.5,
+     "a20": 47,
+     "nh60": 0,
+     "top": [
+      "TGLS",
+      "P",
+      "TEL"
+     ]
+    },
+    {
+     "sector": "Life Insurance",
+     "n": 16,
+     "r60": -12.9,
+     "r20": -12.4,
+     "rsr": 31.4,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "RGA",
+      "MET",
+      "PRI"
+     ]
+    },
+    {
+     "sector": "Major Banks",
+     "n": 118,
+     "r60": -15.6,
+     "r20": -15.6,
+     "rsr": 29.5,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "CBC",
+      "BANF",
+      "BHRB"
+     ]
+    },
+    {
+     "sector": "Electrical Products",
+     "n": 21,
+     "r60": -22.1,
+     "r20": -7.0,
+     "rsr": 28.9,
+     "a20": 14,
+     "nh60": 0,
+     "top": [
+      "VLTO",
+      "ITRI",
+      "MRCY"
+     ]
+    },
+    {
+     "sector": "Oil and Gas Field Machinery",
+     "n": 9,
+     "r60": -18.2,
+     "r20": -9.7,
+     "rsr": 28.7,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "FLOC",
+      "WFRD",
+      "SEI"
+     ]
+    },
+    {
+     "sector": "Savings Institutions",
+     "n": 7,
+     "r60": -15.9,
+     "r20": -13.5,
+     "rsr": 28.3,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "EBC",
+      "AX",
+      "CLBK"
+     ]
+    },
+    {
+     "sector": "Farming/Seeds/Milling",
+     "n": 8,
+     "r60": -21.4,
+     "r20": -6.1,
+     "rsr": 26.7,
+     "a20": 25,
+     "nh60": 0,
+     "top": [
+      "DOLE",
+      "CALM",
+      "DMC"
+     ]
+    },
+    {
+     "sector": "Integrated oil Companies",
+     "n": 15,
+     "r60": -17.4,
+     "r20": -12.8,
+     "rsr": 26.3,
+     "a20": 7,
+     "nh60": 0,
+     "top": [
+      "COP",
+      "CVX",
+      "BP"
+     ]
+    },
+    {
+     "sector": "Engineering & Construction",
+     "n": 8,
+     "r60": -16.5,
+     "r20": -1.9,
+     "rsr": 26.2,
+     "a20": 12,
+     "nh60": 0,
+     "top": [
+      "BBUC",
+      "PWR",
+      "EME"
+     ]
+    },
+    {
+     "sector": "Semiconductors",
+     "n": 57,
+     "r60": -26.8,
+     "r20": -14.3,
+     "rsr": 24.0,
+     "a20": 25,
+     "nh60": 0,
+     "top": [
+      "LSCC",
+      "SYNA",
+      "MPWR"
+     ]
+    },
+    {
+     "sector": "Construction/Ag Equipment/Trucks",
+     "n": 4,
+     "r60": -13.8,
+     "r20": -2.7,
+     "rsr": 23.5,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "TEX",
+      "CNH",
+      "CAT"
+     ]
+    },
+    {
+     "sector": "Water Sewer Pipeline Comm & Power Line Construction",
+     "n": 5,
+     "r60": -21.7,
+     "r20": -8.1,
+     "rsr": 22.2,
+     "a20": 20,
+     "nh60": 0,
+     "top": [
+      "MYRG",
+      "PRIM",
+      "MTZ"
+     ]
+    },
+    {
+     "sector": "Precious Metals",
+     "n": 36,
+     "r60": -27.2,
+     "r20": -7.9,
+     "rsr": 18.7,
+     "a20": 22,
+     "nh60": 0,
+     "top": [
+      "RGLD",
+      "OR",
+      "FNV"
+     ]
+    },
+    {
+     "sector": "Oilfield Services/Equipment",
+     "n": 10,
+     "r60": -28.7,
+     "r20": -13.5,
+     "rsr": 15.5,
+     "a20": 10,
+     "nh60": 0,
+     "top": [
+      "WBI",
+      "RES",
+      "SLB"
+     ]
+    },
+    {
+     "sector": "Metal Mining",
+     "n": 12,
+     "r60": -29.7,
+     "r20": -16.9,
+     "rsr": 10.3,
+     "a20": 0,
+     "nh60": 0,
+     "top": [
+      "CLF",
+      "RIO",
+      "AUGO"
+     ]
+    },
+    {
+     "sector": "Other Metals and Minerals",
+     "n": 4,
+     "r60": -30.6,
+     "r20": -7.6,
+     "rsr": 10.0,
+     "a20": 25,
+     "nh60": 0,
+     "top": [
+      "NXE",
+      "CCJ",
+      "DNN"
+     ]
+    }
+   ],
+   "date": "2026-12-14"
   }
  ]
 }
