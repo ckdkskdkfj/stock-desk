@@ -1,8 +1,8 @@
-12:27:43 try pykrx 20261215
+11:53:47 try pykrx 20261216
 KRX 로그인 실패: KRX_ID 또는 KRX_PW 환경 변수가 설정되지 않았습니다.
 Error occurred in get_market_ohlcv_by_ticker: Expecting value: line 1 column 1 (char 0)
-12:27:44 pykrx ohlcv fail 20261215 KeyError("None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]")
-12:27:44 FAIL pykrx: RuntimeError('pykrx: 20261215 스냅샷 없음(당일 미게시 또는 접속 차단)')
+11:53:49 pykrx ohlcv fail 20261216 KeyError("None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]")
+11:53:49 FAIL pykrx: RuntimeError('pykrx: 20261216 스냅샷 없음(당일 미게시 또는 접속 차단)')
 Traceback (most recent call last):
   File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
     rows, hist, closes, src = fn(D)
@@ -12,92 +12,44 @@ Traceback (most recent call last):
                                               ^^^^^^^^^^^^^
   File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
     raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
-RuntimeError: pykrx: 20261215 스냅샷 없음(당일 미게시 또는 접속 차단)
-12:27:44 try fdr 20261215
-12:27:45 FAIL fdr: <HTTPError 404: 'Not Found'>
+RuntimeError: pykrx: 20261216 스냅샷 없음(당일 미게시 또는 접속 차단)
+11:53:49 try fdr 20261216
+11:53:49 FAIL fdr: RuntimeError('fdr 목록 0종목뿐')
 Traceback (most recent call last):
   File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
     rows, hist, closes, src = fn(D)
                               ^^^^^
-  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 178, in build_from_fdr
-    lst = fdr.StockListing("KRX")
-          ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/FinanceDataReader/data.py", line 189, in StockListing
-    return KrxMarcapListingCache(market).read()
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/FinanceDataReader/krx/listing.py", line 89, in read
-    df = _read_cache_csv(url, dtype={'Code': str, 'Dept': str, 'ChangeCode': str, 'MarketId': str})
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/FinanceDataReader/krx/listing.py", line 53, in _read_cache_csv
-    df = pd.read_csv(url, **kwargs)
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
-    return _read(filepath_or_buffer, kwds)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 620, in _read
-    parser = TextFileReader(filepath_or_buffer, **kwds)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
-    self._engine = self._make_engine(f, self.engine)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
-    self.handles = get_handle(
-                   ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/common.py", line 728, in get_handle
-    ioargs = _get_filepath_or_buffer(
-             ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/common.py", line 384, in _get_filepath_or_buffer
-    with urlopen(req_info) as req:
-         ^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/common.py", line 289, in urlopen
-    return urllib.request.urlopen(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 216, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 525, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 634, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 563, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 496, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 643, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 404: Not Found
-12:27:45 try naver 20261215
-12:27:47 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
-12:27:47 naver mcap unit × 100000000.0
-12:27:56 naver hist 0 / 310
-12:28:43 naver hist 50 / 310
-12:29:27 naver hist 100 / 310
-12:30:08 naver hist 150 / 310
-12:30:50 naver hist 200 / 310
-12:31:34 naver hist 250 / 310
-12:32:15 naver hist 300 / 310
-12:32:22 wrote data/kr/2026-12-15.json 3840 bytes
-12:32:22 wrote data/kr/latest.json 3840 bytes
-12:32:22 wrote data/kr/universe.json 57210 bytes
-12:32:22 업종 캐시 2744 · naver 2026-12-11 · 빠진 종목 37
-12:32:23 naver industry list 200 ['groups', 'localOpenTimeDesc', 'marketStatus', 'page', 'pageSize', 'stockListSortType', 'totalCount']
-12:32:24 naver industry 그룹 79
-12:32:24 naver industry detail 200 ['groupInfo', 'localOpenTimeDesc', 'marketStatus', 'page', 'pageSize', 'stockListSortType', 'stocks', 'totalCount']
-12:33:41 naver industry 종목 2654
-12:33:41 naver 업종 적중 255 / 288
-12:33:41 wrote data/kr/sectors.json 82756 bytes
-12:33:41 wrote data/kr/signals.json 129801 bytes
-12:33:41 wrote data/kr/breadth.json 5031 bytes
-12:33:41 wrote data/kr/sector_rs.json 155618 bytes
-12:33:41 sector_rs 32 업종
-12:33:41 wrote data/kr/cycles.json 31165 bytes
-12:33:41 cycles 32 업종
-12:33:41 wrote data/kr/2026-12-15.json 3866 bytes
-12:33:41 wrote data/kr/latest.json 3866 bytes
-12:33:41 signals ok · 업종 2654
-12:33:41 wrote data/status_kr.json 167 bytes
-12:33:41 done {'raw': 8, 'pass': 1, 'basDt': '2026-12-15', 'src': 'naver'}
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 203, in build_from_fdr
+    raise RuntimeError(f"fdr 목록 {len(rows)}종목뿐")
+RuntimeError: fdr 목록 0종목뿐
+11:53:49 try naver 20261216
+11:53:51 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+11:53:51 naver mcap unit × 100000000.0
+11:54:00 naver hist 0 / 312
+11:54:46 naver hist 50 / 312
+11:55:34 naver hist 100 / 312
+11:56:16 naver hist 150 / 312
+11:56:55 naver hist 200 / 312
+11:57:37 naver hist 250 / 312
+11:58:17 naver hist 300 / 312
+11:58:27 wrote data/kr/2026-12-16.json 3977 bytes
+11:58:27 wrote data/kr/latest.json 3977 bytes
+11:58:27 wrote data/kr/universe.json 57910 bytes
+11:58:27 업종 캐시 2654 · naver 2026-12-15 · 빠진 종목 33
+11:58:28 naver industry list 200 ['groups', 'localOpenTimeDesc', 'marketStatus', 'page', 'pageSize', 'stockListSortType', 'totalCount']
+11:58:29 naver industry 그룹 79
+11:58:30 naver industry detail 200 ['groupInfo', 'localOpenTimeDesc', 'marketStatus', 'page', 'pageSize', 'stockListSortType', 'stocks', 'totalCount']
+11:59:47 naver industry 종목 2600
+11:59:47 naver 업종 적중 266 / 292
+11:59:47 wrote data/kr/sectors.json 81154 bytes
+11:59:47 wrote data/kr/signals.json 130681 bytes
+11:59:47 wrote data/kr/breadth.json 5214 bytes
+11:59:47 wrote data/kr/sector_rs.json 162529 bytes
+11:59:47 sector_rs 32 업종
+11:59:47 wrote data/kr/cycles.json 31148 bytes
+11:59:47 cycles 32 업종
+11:59:47 wrote data/kr/2026-12-16.json 3997 bytes
+11:59:47 wrote data/kr/latest.json 3997 bytes
+11:59:47 signals ok · 업종 2600
+11:59:47 wrote data/status_kr.json 168 bytes
+11:59:47 done {'raw': 19, 'pass': 1, 'basDt': '2026-12-16', 'src': 'naver'}
