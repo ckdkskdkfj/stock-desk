@@ -1,30 +1,30 @@
-18:36:13 universe 2294
-18:36:21 yf 200 / 2294 hist 200
-18:36:29 yf 400 / 2294 hist 400
-18:36:38 yf 600 / 2294 hist 600
-18:36:46 yf 800 / 2294 hist 800
-18:36:55 yf 1000 / 2294 hist 1000
-18:37:03 yf 1200 / 2294 hist 1200
-18:37:11 yf 1400 / 2294 hist 1400
-18:37:20 yf 1600 / 2294 hist 1600
-18:37:28 yf 1800 / 2294 hist 1800
-18:37:36 yf 2000 / 2294 hist 2000
-18:37:45 yf 2200 / 2294 hist 2200
-18:37:50 yf 2294 / 2294 hist 2294
-18:37:51 yf 2 / 2 hist 2
-18:37:53 analyst VRDN ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-18:37:53 analyst XERS ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
-18:38:02 analyst 18 / 18 종목 · 오류 0
-18:38:02 wrote data/us/analyst.json 5761 bytes
-18:38:02 wrote data/us/2026-12-14.json 67788 bytes
-18:38:02 wrote data/us/latest.json 67788 bytes
-18:38:02 wrote data/us/universe.json 540316 bytes
-18:38:02 wrote data/us/signals.json 888020 bytes
-18:38:02 wrote data/us/breadth.json 9512 bytes
-18:38:02 wrote data/us/sector_rs.json 1246502 bytes
-18:38:02 sector_rs 115 업종
-18:38:02 wrote data/us/cycles.json 87518 bytes
-18:38:02 cycles 125 업종
-18:38:41 wrote data/us/earnings.json 2689 bytes
-18:38:41 signals 2291
-18:38:41 wrote data/status_us.json 166 bytes
+10:54:25 universe 2296
+10:54:32 yf 200 / 2296 hist 200
+10:54:41 yf 400 / 2296 hist 400
+10:54:50 yf 600 / 2296 hist 600
+10:54:58 yf 800 / 2296 hist 800
+10:55:07 yf 1000 / 2296 hist 1000
+10:55:16 yf 1200 / 2296 hist 1200
+10:55:25 yf 1400 / 2296 hist 1400
+10:55:33 yf 1600 / 2296 hist 1600
+10:55:42 yf 1800 / 2296 hist 1800
+10:55:51 yf 2000 / 2296 hist 2000
+10:55:59 yf 2200 / 2296 hist 2200
+10:56:04 yf 2296 / 2296 hist 2296
+10:56:06 yf 2 / 2 hist 2
+10:56:08 analyst KOD ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+10:56:08 analyst VRDN ['dn30', 'dn7', 'eps', 'n30', 'tgt', 'up30', 'up7']
+10:56:14 analyst 12 / 12 종목 · 오류 0
+10:56:14 wrote data/us/analyst.json 3798 bytes
+10:56:14 wrote data/us/2026-12-15.json 45820 bytes
+10:56:14 wrote data/us/latest.json 45820 bytes
+10:56:14 wrote data/us/universe.json 539322 bytes
+10:56:14 wrote data/us/signals.json 894040 bytes
+10:56:14 wrote data/us/breadth.json 9703 bytes
+10:56:14 wrote data/us/sector_rs.json 1271457 bytes
+10:56:14 sector_rs 115 업종
+10:56:14 wrote data/us/cycles.json 89618 bytes
+10:56:14 cycles 125 업종
+10:58:35 wrote data/us/earnings.json 2727 bytes
+10:58:35 signals 2293
+10:58:35 wrote data/status_us.json 166 bytes
