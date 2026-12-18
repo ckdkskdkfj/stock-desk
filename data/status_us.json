@@ -1,8 +1,6 @@
 {
  "market": "US",
- "ok": true,
- "msg": "2026-12-15 52주 신고가 12 / 기준 집단 2256",
- "at": "2026-12-17T10:58:35+09:00",
- "date": "2026-12-15",
- "pass": 12
+ "ok": false,
+ "msg": "실패: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+ "at": "2026-12-18T09:58:18+09:00"
 }
