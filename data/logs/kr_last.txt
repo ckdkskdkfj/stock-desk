@@ -1,18 +1,352 @@
-23:46:04 try pykrx 20261224
+23:39:16 try pykrx 20261225
 KRX 로그인 실패: KRX_ID 또는 KRX_PW 환경 변수가 설정되지 않았습니다.
-23:47:51 ticker_and_name 없음 → 개별 조회 324 AttributeError("module 'pykrx.stock' has no attribute 'get_m
-23:48:11 wrote data/kr/2026-12-24.json 14020 bytes
-23:48:11 wrote data/kr/latest.json 14020 bytes
-23:48:11 wrote data/kr/universe.json 58310 bytes
-23:48:11 업종 캐시 2600 · naver 2026-12-16 · 빠진 종목 27
-23:48:11 wrote data/kr/signals.json 107521 bytes
-23:48:11 wrote data/kr/breadth.json 6133 bytes
-23:48:11 wrote data/kr/sector_rs.json 197295 bytes
-23:48:11 sector_rs 32 업종
-23:48:11 wrote data/kr/cycles.json 62 bytes
-23:48:11 cycles 0 업종
-23:48:11 wrote data/kr/2026-12-24.json 14125 bytes
-23:48:11 wrote data/kr/latest.json 14125 bytes
-23:48:11 signals ok · 업종 2600
-23:48:11 wrote data/status_kr.json 164 bytes
-23:48:11 done {'raw': 22, 'pass': 4, 'basDt': '2026-12-24', 'src': 'krx'}
+23:39:19 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+23:39:19 try fdr 20261225
+23:39:21 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:39:21 try naver 20261225
+23:39:22 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+23:39:22 naver mcap unit × 100000000.0
+23:39:27 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:39:27 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+23:44:27 try pykrx 20261225
+23:44:28 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+23:44:28 try fdr 20261225
+23:44:30 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:44:30 try naver 20261225
+23:44:31 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+23:44:31 naver mcap unit × 100000000.0
+23:44:37 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:44:37 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+23:49:37 try pykrx 20261225
+23:49:38 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+23:49:38 try fdr 20261225
+23:49:39 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:49:39 try naver 20261225
+23:49:41 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+23:49:41 naver mcap unit × 100000000.0
+23:49:46 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:49:46 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+23:54:46 try pykrx 20261225
+23:54:47 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+23:54:47 try fdr 20261225
+23:54:49 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:54:49 try naver 20261225
+23:54:50 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+23:54:50 naver mcap unit × 100000000.0
+23:54:55 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:54:55 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+23:59:55 try pykrx 20261225
+23:59:56 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+23:59:56 try fdr 20261225
+23:59:58 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+23:59:58 try naver 20261225
+23:59:59 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+23:59:59 naver mcap unit × 100000000.0
+00:00:05 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:00:05 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+00:05:05 try pykrx 20261225
+00:05:06 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+00:05:06 try fdr 20261225
+00:05:08 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:05:08 try naver 20261225
+00:05:09 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+00:05:09 naver mcap unit × 100000000.0
+00:05:14 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:05:14 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+00:10:14 try pykrx 20261225
+00:10:15 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+00:10:15 try fdr 20261225
+00:10:17 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:10:17 try naver 20261225
+00:10:18 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+00:10:18 naver mcap unit × 100000000.0
+00:10:23 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:10:23 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+00:15:23 try pykrx 20261225
+00:15:25 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+00:15:25 try fdr 20261225
+00:15:26 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:15:26 try naver 20261225
+00:15:27 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+00:15:27 naver mcap unit × 100000000.0
+00:15:32 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:15:32 당일 데이터 미게시 또는 실패 — 5분 후 재시도
+00:20:32 try pykrx 20261225
+00:20:33 FAIL pykrx: RuntimeError('pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 150, in build_from_pykrx
+    days, cap, names, kospi, kosdaq, closes = load_pykrx(D)
+                                              ^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 117, in load_pykrx
+    raise RuntimeError(f"pykrx: {d} 스냅샷 없음(당일 미게시 또는 접속 차단)")
+RuntimeError: pykrx: 20261225 스냅샷 없음(당일 미게시 또는 접속 차단)
+00:20:33 try fdr 20261225
+00:20:35 FAIL fdr: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 205, in build_from_fdr
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:20:35 try naver 20261225
+00:20:37 naver list keys KOSPI ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl', 'itemLogoUrl', 'localTradedAt', 'marketStatus', 'marketValue', 'marketValueHangeul', 'marketValueRaw', 'nav', 'newPcUrl', 'overMarketPriceInfo', 'reutersCode', 'sosok', 'stockEndType', 'stockExchangeType', 'stockMiniImageChart', 'stockName', 'stockType', 'threeMonthEarningRate', 'tradableStatus', 'tradableStatusCode', 'tradableStatusUpdatedAt', 'tradeStopType']
+00:20:37 naver mcap unit × 100000000.0
+00:20:42 FAIL naver: RuntimeError('네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)')
+Traceback (most recent call last):
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 553, in main
+    rows, hist, closes, src = fn(D)
+                              ^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 278, in build_from_naver
+    hist = fill_hist_naver(D, rows, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-desk/stock-desk/pipeline/kr.py", line 214, in fill_hist_naver
+    raise RuntimeError(f"네이버 이력 마지막 날짜 {h0[-1][0] if h0 else None} ≠ {D} (당일 미반영)")
+RuntimeError: 네이버 이력 마지막 날짜 20261224 ≠ 20261225 (당일 미반영)
+00:20:42 wrote data/status_kr.json 216 bytes
